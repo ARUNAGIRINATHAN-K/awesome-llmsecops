@@ -177,6 +177,7 @@ LLMSecOps is a new discipline integrating cybersecurity throughout the entire li
 ### Compliance & Governance
 
 - [AI Fairness 360 (AIF360)](https://github.com/Trusted-AI/AIF360) - Open-source toolkit for detecting and mitigating algorithmic bias in machine learning models.
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) - Self-hosted runtime for recording agent-governance evidence, deriving ledger-backed verdicts and verifying audit-export integrity
 - [CCPA/CPRA](https://oag.ca.gov/privacy/ccpa) - California Consumer Privacy Act regulating automated decision-making and consumer data privacy rights.
 - [Datasheets for Datasets](https://arxiv.org/abs/1803.09010) - Structured documentation framework detailing dataset provenance, composition, and intended usage scope.
 - [EU AI Act](https://artificialintelligenceact.eu/) - Comprehensive European regulation classifying AI systems by risk level with binding compliance requirements.
